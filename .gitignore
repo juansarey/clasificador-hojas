@@ -1,0 +1,31 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Dataset e imágenes
+dataset/
+
+# Modelos entrenados
+models/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local
+.env
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Archivos temporales
+*.log
